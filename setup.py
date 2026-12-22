@@ -33,7 +33,7 @@ setup(
     install_requires=[
         'Django>=3.2,<5',
         'django-tastypie>=0.14.3',
-        'docutils==0.15',
+        'docutils==0.23.1',
     ],
     extras_require={
       'swagger': [
